@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gong Si Bolong: Adu Bacot Kosmik</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@600;800&display=swap">
+<style>
+:root{--dot:#2a1d1216;--bg:#f3ead2;--ink:#2a1d12;--card:#fffaf0;--line:#2a1d12;--gold:#e0a312;--red:#c2412d;--green:#3f7d4e;--blue:#2d5f8a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--dot:#f6ecd014;--bg:#1b1830;--ink:#f6ecd0;--card:#2a2548;--line:#f6ecd0}}
+:root[data-theme="dark"]{--dot:#f6ecd014;--bg:#1b1830;--ink:#f6ecd0;--card:#2a2548;--line:#f6ecd0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(circle at 15% 0,#e0a31230,transparent 45%),radial-gradient(circle at 100% 70%,#3f86b52a,transparent 45%),radial-gradient(var(--dot) 1.6px,transparent 1.8px);background-size:auto,auto,22px 22px;background-attachment:fixed;color:var(--ink);font:600 16px/1.45 Nunito,system-ui,sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:14px}
+h1,.fx,.lv{font-family:Bangers,Impact,sans-serif;letter-spacing:.04em;font-weight:400}
+h1{font-size:30px;margin:4px 0 2px}
+.sub{opacity:.75;font-size:14px;margin:0 0 10px}
+.card{background:var(--card);border:3px solid var(--line);border-radius:14px;box-shadow:4px 4px 0 var(--line);padding:12px;margin-bottom:12px}
+.lv{font-size:20px}
+.stage{position:relative;border:3px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:12px;box-shadow:4px 4px 0 var(--line);line-height:0}.stage svg{display:block;width:100%;height:auto}.bob{animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-5px)}}.wipe{animation:wp .9s ease-out}@keyframes wp{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}.fade{animation:fd .5s}@keyframes fd{from{opacity:0;transform:translateY(6px)}}.dlg p{font-size:17px;margin:0 0 10px}.dlg .row{display:flex;gap:8px;align-items:center}.dlg .row button:first-child{flex:1}.tl{position:relative;height:34px;border:3px solid var(--line);border-radius:10px;background:#3f86b544;margin-bottom:10px;overflow:hidden}.zone{position:absolute;top:0;bottom:0;background:#3f7d4e88}.zone.p{background:#3f7d4e}.mk{position:absolute;top:0;bottom:0;width:7px;background:#c2412d;border:1px solid #2a1d12;transform:translateX(-3px)}.pad.lit{filter:brightness(1.5);transform:scale(1.1);box-shadow:0 0 14px #ffe14a}
+.stage .env{position:absolute;left:10px;top:8px;line-height:1.4;font-size:13px;font-family:Nunito,sans-serif;font-weight:800;background:#0008;color:#fff;padding:2px 8px;border-radius:8px;max-width:75%}
+.stage .deco{position:absolute;right:12px;top:6px;font-size:30px}
+.fx{line-height:1;position:absolute;left:50%;top:38%;transform:translate(-50%,-50%) rotate(-6deg);font-size:46px;color:#ffd23f;-webkit-text-stroke:2px #2a1d12;opacity:0;pointer-events:none}
+.fx.go{animation:pop .8s ease-out}
+@keyframes pop{0%{opacity:1;transform:translate(-50%,-50%) scale(.4) rotate(-6deg)}30%{opacity:1;transform:translate(-50%,-50%) scale(1.15) rotate(-6deg)}100%{opacity:0;transform:translate(-50%,-90%) scale(1) rotate(-6deg)}}
+.shake{animation:sh .3s}
+@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.bar{margin:6px 0}
+.bar b{display:flex;justify-content:space-between;font-size:14px}
+.track{height:16px;border:2px solid var(--line);border-radius:9px;overflow:hidden;background:#0002}
+.fill{height:100%;transition:width .4s}
+.log{min-height:76px;font-size:15px}
+.log p{margin:0 0 4px}
+.moves{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+button{font:800 15px Nunito,system-ui,sans-serif;color:var(--ink);background:var(--card);border:3px solid var(--line);border-radius:12px;padding:10px 8px;cursor:pointer;box-shadow:3px 3px 0 var(--line);text-align:left;min-height:48px}
+button small{display:block;font-weight:600;opacity:.7;font-size:12px}
+button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--line)}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+.item{background:#f4d9a0;color:#2a1d12}
+.main{background:var(--gold);color:#2a1d12;text-align:center;width:100%;font-size:18px}
+.end{text-align:center}
+.end .big{font-size:56px}.mini{min-height:32px;padding:4px 10px;font-size:13px;box-shadow:2px 2px 0 var(--line)}.lvc svg{display:block;width:100%;height:auto;border:3px solid var(--line);border-radius:10px;margin-bottom:8px}.lvc .main{margin-top:8px}
+@media (prefers-reduced-motion:reduce){.fx.go,.shake,.bob,.wipe,.fade{animation:none}.fill,.stage{transition:none}}
+.who{font-family:Bangers,Impact,sans-serif;letter-spacing:.05em;font-size:20px;color:var(--red);display:block;margin-bottom:2px}.act{font-style:italic}</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+const L=[
+{n:"Level 1: Tepian Sungai Krukut",act:"Exposition",env:"Pagi berkabut, arus deras, lumpur tebal",bg:"linear-gradient(#cfe3d6,#6fa08a)",deco:"🌫️🌳",foe:"🌊",foeName:"Hambatan Arus",bar:"HP Hambatan",hp:60,me:"Stamina Pak Jimin",
+ intro:"Pak Jimin menemukan piringan logam berlubang di Sungai Krukut. Tarik ke daratan sebelum stamina habis!",
+ moves:[["Tarik","Tarik sekuat tenaga",12,18,"TARIK!"],["Bersihkan","Singkirkan lumpur",9,13,"SRET!"],["Puja","Doa ke leluhur (untung-untungan)",5,24,"OM!"]],
+ atk:["Arus menyeret gong menjauh!",8,12,"BYUR!"],heal:0,
+ win:"Gong terangkat! Warga menyebutnya Gong Si Bolong.",reward:"Item Gong Si Bolong + skill Tabuhan Sakral"},
+{n:"Level 2: Panggung Festival",act:"Rising Action",env:"Malam, obor menyala, mendung mulai turun",bg:"linear-gradient(#2b2150,#7a3b4f)",deco:"🔥🏮",foe:"👽",foeName:"Alien Pengacara",bar:"Bar Kesabaran Hukum",hp:100,me:"Mental Pak Jimin",
+ intro:"Alien Pengacara datang membawa toa dan koper. Festival terancam dibubarkan!",
+ moves:[["Ngeles","Dalih licin",12,20,"NGELES!"],["Bawa Adat","Pasal adat vs pasal hukum",14,22,"SAH!"],["Sok Polos","Pura-pura tidak tahu",8,26,"HAH?"],["Pukul Gong","Dentang keras",16,20,"DUAR!"]],
+ atk:["Serangan Pasal Somasi Hak Cipta!",12,18,"SOMASI!"],heal:0,
+ win:"Alien mundur sementara. Raksasa turun memeriksa gong.",reward:"2 slot jurus baru + Mental pulih 50%",restore:.5},
+{n:"Level 3: Panggung Porak-poranda",act:"Climax",env:"Angin kencang, bayangan Raksasa, kilat",bg:"linear-gradient(#10141f,#3b4a6b)",deco:"⚡🌪️",foe:"🧌",foeName:"Raksasa Hijau",bar:"Emosi Raksasa",hp:100,goal:30,turns:5,me:"Mental Pak Jimin",
+ intro:"Raksasa sadar antingnya bolong! Bertahan 5 giliran dan turunkan emosinya sampai 30 atau kurang.",
+ moves:[["Ngeles","Dalih licin",14,22,"NGELES!"],["Bawa Adat","Pasal adat",16,24,"SAH!"],["Sok Polos","Pura-pura tidak tahu",10,28,"HAH?"],["Pukul Gong","Dentang keras",15,22,"DUAR!"]],
+ atk:["Ancaman Kerja Rodi 14 Turunan! + Pasal Pengerusakan Barang Bukti",12,20,"BRAK!"],heal:1,
+ win:"Raksasa berhenti menyerang dan mulai penasaran dengan lubang di anting.",reward:"Jurus pamungkas Inovasi Desain Vintage"},
+{n:"Level 4: Panggung yang Sunyi",act:"Resolution",env:"Tegang, mata Raksasa dan Alien menatap",bg:"linear-gradient(#1b1830,#6b3a6f)",deco:"📣💼",foe:"🧌👽",foeName:"Raksasa dan Pengacara",bar:"Ketertarikan Fashion",hp:100,invert:1,me:"Mental Pak Jimin",
+ intro:"Yakinkan Raksasa bahwa lubang itu desain Custom Hollow Vintage. Naikkan ketertarikannya sampai 100%.",
+ moves:[["Alasan Vintage","Ini tren tahun lalu",14,22,"VINTAGE!"],["Angin Semilir","Lewat lubang itu sejuk",12,20,"SEMILIR~"],["Gaya Edgy","Bolong itu keren",16,26,"EDGY!"],["Diskon Warga","Harga spesial",12,18,"DISKON!"]],
+ atk:["Serangan gabungan: ancaman sita aset desa!",10,18,"SITA!"],heal:1,
+ win:"Raksasa suka gaya edgy anting bolongnya. Somasi batal, alien melempar 2 koin emas.",reward:"Ending: Bengkel Custom dan Laundry Kosmik Tanah Baru"}
+];
+const PAL=[["#cfe3d6","#8fb8a2"],["#2b2150","#9a4a5a"],["#0d1020","#46557a"],["#1b1830","#7a3f78"]];
+const K='stroke="#2a1d12" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"';
+function scene(i){
+ let s=`<defs><linearGradient id="sk${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${PAL[i][0]}"/><stop offset="1" stop-color="${PAL[i][1]}"/></linearGradient></defs><rect width="400" height="210" fill="url(#sk${i})"/>${bg(i)}`;
+ if(i==0)s+=`<g fill="#2f6b4a"><rect x="30" y="70" width="12" height="90"/><circle cx="36" cy="64" r="34"/><rect x="330" y="60" width="14" height="100"/><circle cx="337" cy="54" r="40"/><circle cx="150" cy="96" r="26" fill="#3d7d58"/><rect x="146" y="104" width="8" height="56"/></g><ellipse cx="200" cy="120" rx="170" ry="16" fill="#fff" opacity=".35"/><ellipse cx="90" cy="146" rx="120" ry="12" fill="#fff" opacity=".3"/><rect y="152" width="400" height="58" fill="#3f86b5"/><path d="M0 170q25-10 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0" fill="none" stroke="#e8f4fb" stroke-width="4"/><path d="M0 194q25-10 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0" fill="none" stroke="#a8d4ec" stroke-width="4"/><path d="M0 152q40-8 92 8v50H0z" fill="#7a5436" stroke="#2a1d12" stroke-width="2.5"/>`;
+ if(i==1)s+=`<circle cx="320" cy="40" r="22" fill="#f6e7a8"/><g fill="#1d1638" opacity=".7"><ellipse cx="250" cy="50" rx="60" ry="16"/><ellipse cx="130" cy="34" rx="50" ry="12"/></g><path d="M0 30L400 14" stroke="#2a1d12" stroke-width="2"/>${[20,70,120,170,220,270,320,370].map((x,k)=>`<polygon points="${x},${30-x*.04} ${x+22},${28-x*.04} ${x+11},${48-x*.04}" fill="${k%2?'#e0a312':'#c2412d'}"/>`).join("")}${[28,372].map(x=>`<rect x="${x-3}" y="112" width="6" height="80" fill="#5a3a20"/><ellipse cx="${x}" cy="104" rx="10" ry="16" fill="#ff9d2e"/><ellipse cx="${x}" cy="108" rx="5" ry="9" fill="#ffe27a"/>`).join("")}<rect y="186" width="400" height="24" fill="#6b4426"/><path d="M0 186H400" stroke="#2a1d12" stroke-width="3"/>`;
+ if(i==2)s+=`<g fill="#2a3148"><ellipse cx="90" cy="40" rx="90" ry="30"/><ellipse cx="260" cy="30" rx="110" ry="34"/><ellipse cx="380" cy="60" rx="60" ry="26"/></g><polygon points="205,60 180,110 200,108 185,150 232,95 210,98 228,60" fill="#ffe14a" stroke="#fff" stroke-width="2"/><path d="M20 90h50M60 120h60M300 150h70M20 160h40" stroke="#cfd8f0" stroke-width="2" opacity=".6"/><rect y="186" width="400" height="24" fill="#4a3322"/><path d="M0 186H400" stroke="#2a1d12" stroke-width="3"/><polygon points="150,186 190,168 200,186" fill="#6b4426" stroke="#2a1d12" stroke-width="2"/><polygon points="214,186 244,176 254,186" fill="#6b4426" stroke="#2a1d12" stroke-width="2"/>`;
+ if(i==3)s+=`<g fill="#fff" opacity=".7"><circle cx="60" cy="30" r="1.8"/><circle cx="150" cy="20" r="1.8"/><circle cx="260" cy="34" r="1.8"/><circle cx="350" cy="18" r="1.8"/></g><polygon points="200,0 110,200 300,200" fill="#fff6c8" opacity=".18"/><path d="M0 0h38v210H0zM400 0h-38v210h38z" fill="#8a2a3a" stroke="#2a1d12" stroke-width="2.5"/><rect y="186" width="400" height="24" fill="#3a2440"/><path d="M0 186H400" stroke="#2a1d12" stroke-width="3"/>`;
+ return s}
+function jimin(i,mm=0){
+ const g=i?`<g transform="translate(118,132)"><circle r="17" fill="#e0a312" ${K}/><circle r="11" fill="none" stroke="#b87f0a" stroke-width="2"/><circle r="5" fill="#2a1d12"/></g>`:`<path d="M92 142Q120 160 146 172" fill="none" ${K}/><g transform="translate(152,180)"><circle r="16" fill="#e0a312" ${K}/><circle r="5" fill="#3f86b5"/></g>`;
+ return `<g transform="translate(62,0)"><ellipse cx="0" cy="194" rx="28" ry="5" fill="#0005"/><g ${K}><rect x="-13" y="166" width="10" height="26" rx="4" fill="#e0a878"/><rect x="3" y="166" width="10" height="26" rx="4" fill="#e0a878"/><path d="M-18 130q0-12 18-12t18 12v44h-36z" fill="#b5532f"/><path d="M-18 160h36v14h-36z" fill="#2d5f8a"/><path d="M-18 134l-10 24" stroke="#e0a878" stroke-width="8" fill="none"/><path d="${i?'M16 134L40 132':'M16 134L30 142'}" stroke="#e0a878" stroke-width="8" fill="none"/><g fill="#e0a312" stroke="none"><circle cx="-8" cy="136" r="2.5"/><circle cx="6" cy="143" r="2.5"/><circle cx="-4" cy="153" r="2.5"/><circle cx="9" cy="130" r="2"/></g><circle cy="104" r="16" fill="#e0a878"/><path d="M-28 98L0 70L28 98Q0 90-28 98z" fill="#e6c36a"/>${jface(mm)}</g></g>${g}`}
+function alien(x,y,s,fm=0){return `<g transform="translate(${x},${y}) scale(${s})" ${K}><ellipse cy="2" rx="30" ry="5" fill="#0005" stroke="none"/><rect x="-14" y="-34" width="10" height="34" fill="#1f2d4d"/><rect x="4" y="-34" width="10" height="34" fill="#1f2d4d"/><rect x="-22" y="-84" width="44" height="54" rx="6" fill="#26385f"/><polygon points="0,-80 -5,-70 0,-50 5,-70" fill="#c2412d"/><rect x="24" y="-30" width="30" height="22" rx="3" fill="#8a5a2b"/><path d="M33 -30v-6h12v6" fill="none"/><path d="M-22 -72L-44 -92" stroke="#8fd18f" stroke-width="7" fill="none"/><polygon points="-44,-98 -44,-84 -70,-72 -70,-110" fill="#f2f2f2"/><path d="M-58 -76L-58 -106" stroke="#c2412d" stroke-width="6"/><path d="M-8 -134L-14 -150M8 -134L14 -150" fill="none"/><circle cx="-14" cy="-152" r="4" fill="#ffe14a"/><circle cx="14" cy="-152" r="4" fill="#ffe14a"/><ellipse cy="-108" rx="26" ry="32" fill="#8fd18f"/>${aface(fm)}</g>`}
+function giant(x,y,s,m,f=0){
+ const eyes=m?`<circle cx="-15" cy="-6" r="10" fill="#fff"/><circle cx="15" cy="-6" r="10" fill="#fff"/><path d="M-15 -13l3 7-3 7-3-7zM15 -13l3 7-3 7-3-7z" fill="#e0a312" stroke="none"/>`:`<circle cx="-15" cy="-6" r="9" fill="#fff"/><circle cx="15" cy="-6" r="9" fill="#fff"/><circle cx="-13" cy="-4" r="4" fill="#2a1d12"/><circle cx="13" cy="-4" r="4" fill="#2a1d12"/>`;
+ const brow=m?`<path d="M-26 -22q10-8 20-2M26 -22q-10-8-20-2" fill="none"/>`:`<path d="M-28 -20L-6 -12M28 -20L6 -12" stroke-width="5" fill="none"/>`;
+ const mouth=m?`<circle cx="-26" cy="12" r="6" fill="#ff9aa8" stroke="none"/><circle cx="26" cy="12" r="6" fill="#ff9aa8" stroke="none"/><path d="M-14 16q14 14 28 0z" fill="#7a2a2a"/>`:`<path d="M-18 28q18-16 36 0z" fill="#7a2a2a"/><path d="M-10 23v5M0 21v6M10 23v5" stroke="#fff" fill="none"/>`;
+ return `<g transform="translate(${x},${y}) scale(${s})" ${K}><path d="M-62 92q0-52 62-52t62 52z" fill="#4f8f45"/><path d="M-22 -38l-8-20 18 12zM22 -38l8-20-18 12z" fill="#e8dcb0"/><ellipse cx="-43" cy="2" rx="8" ry="13" fill="#6cae5a"/><ellipse cx="43" cy="2" rx="8" ry="13" fill="#6cae5a"/><circle r="42" fill="#6cae5a"/><circle cx="-46" cy="26" r="10" fill="none" stroke="#e0a312" stroke-width="6"/>${gface(m,f)}</g>`}
+function foe(i,fm=0){
+ if(i==0)return `<path d="M220 210Q220 120 280 112Q330 102 340 60Q372 90 380 130Q394 170 394 210z" fill="#3f86b5" ${K}/><path d="M340 60q-26 10-14 32q6-22 26-6" fill="#fff" ${K}/>${wface(fm)}`;
+ if(i==1)return alien(310,196,1.15,fm);
+ if(i==2)return giant(310,100,1.25,0,fm);
+ return alien(245,196,.75,fm)+giant(338,110,1,1,fm)}
+const $=s=>document.querySelector(s);
+const r=(a,b)=>Math.floor(a+Math.random()*(b-a+1));
+let S;
+const HOW=["Cara main: pilih satu aksi tiap giliran. Arus selalu narik balik 6 poin, jadi aksi lemah nggak akan cukup. Tarik paling stabil, Puja untung-untungan.","Cara main: turunkan bar sampai 0. Semua jurus sah, tapi Bawa Adat dan Pukul Gong paling konsisten. Sok Polos bisa gede, bisa kecil.","Cara main: cuma ada 5 giliran. Pilih jurus damage besar (Bawa Adat paling kuat). Kalau Mental tipis, Kopi atau Jamu bisa dipakai, tapi makan 1 giliran.","Cara main: naikkan bar sampai 100%. Gaya Edgy paling kuat, yang lain tetap sah tapi lebih lambat. Item makan 1 giliran, pakai pas Mental tipis."];
+["time","counter","memory","taste"].forEach((m,i)=>L[i].mode=m);L[1].heal=0;L[2].heal=0;
+L[2].intro="Raksasa menghentak mengikuti ritme. Tiru ritme gongnya untuk meredam amarahnya! Turunkan emosinya ke 30 atau kurang dalam 5 ronde.";
+HOW.splice(0,4,"Cara main: penanda merah bergerak bolak-balik. Klik TARIK! pas penanda ada di zona hijau, makin tengah makin kuat. Arus menarik balik tiap giliran, jadi jangan meleset.","Cara main: tiap giliran Alien melempar klaim hukum. Baca petunjuknya, lalu pilih jurus yang nyambung. Jurus yang nyambung bikin kamu nggak kena serangan.","Cara main: perhatikan urutan gong yang menyala, lalu tabuh urutan yang sama. Ritme benar penuh bikin emosi Raksasa turun jauh. Salah ritme bikin Mental berkurang. Ada 5 ronde.","Cara main: baca selera Raksasa tiap giliran dan pilih jurus yang cocok. Jangan ulang jurus yang sama terus, dia gampang bosan. Variasi memberi bonus.");
+const ATK=[["Lagu daerah ini hak cipta saya!","dia klaim soal budaya",1],["Mana izin panggungnya?!","dia nanya hal teknis, bikin dia bingung",2],["Bayar denda sekarang juga!","alihkan topiknya",0],["Diam! Ini ruang sidang!","balas dengan suara yang lebih keras",3]];
+const WANT=[["Dia nostalgia sama barang zaman dulu.",0],["Dia kegerahan dan pengen yang adem.",1],["Dia pengen tampil beda dan berani.",2],["Dia ngelirik harga, dompetnya menjerit.",3]];
+let TM=[],IV=null;
+function stopT(){clearInterval(IV);IV=null;TM.forEach(clearTimeout);TM=[]}
+function pickDiff(n,p){let x;do x=r(0,n-1);while(x===p);return x}
+function shk(){const s=$("#stage");s&&s.classList.add("shake")}
+function lit(k){const b=document.getElementById("p"+k);if(!b)return;b.classList.add("lit");setTimeout(()=>b.classList.remove("lit"),400)}
+function setup(){const l=L[S.i],e=S.e;
+ if(l.mode==="time"){e.z=r(25,75);e.p=0;e.d=1;IV=setInterval(()=>{e.p+=e.d*2.4;if(e.p>=100||e.p<=0){e.d*=-1;e.p=Math.max(0,Math.min(100,e.p))}const m=document.getElementById("mk");if(m)m.style.left=e.p+"%"},30)}
+ if(l.mode==="counter")e.a=r(0,3);
+ if(l.mode==="memory")newSeq();
+ if(l.mode==="taste")e.w=r(0,3)}
+function newSeq(){const e=S.e,n=[2,3,3,4,4][Math.min(S.t,4)];e.seq=Array.from({length:n},()=>r(0,3));e.i=0;e.ph="watch";
+ e.seq.forEach((k,j)=>TM.push(setTimeout(()=>lit(k),800+j*650)));
+ TM.push(setTimeout(()=>{if(S.over)return;e.ph="play";S.tip="Giliranmu! Tabuh urutan yang sama seperti tadi.";draw()},800+n*650))}
+function panel(){const l=L[S.i],e=S.e,hl=k=>S.hint&&k===(l.mode==="counter"?ATK[e.a][2]:WANT[e.w]?.[1]);
+ if(l.mode==="time")return `<div class="card"><div class="tl"><i class="zone" style="left:${e.z-12}%;width:24%"></i><i class="zone p" style="left:${e.z-5}%;width:10%"></i><i id="mk" class="mk" style="left:${e.p}%"></i></div><button class="main" onclick="pull()">TARIK!<small>Klik saat penanda masuk zona hijau. Tengah zona = tarikan sempurna</small></button></div>`;
+ if(l.mode==="memory")return `<div class="card"><small>${e.ph==="watch"?"Perhatikan ritme Raksasa...":`Ulangi ritmenya (${e.i}/${e.seq.length})`}</small></div><div class="moves" style="grid-template-columns:repeat(4,1fr)">`+["#e0a312","#c2412d","#3f7d4e","#2d5f8a"].map((x,k)=>`<button id="p${k}" class="pad" style="background:${x};color:#fff;text-align:center;font-size:22px" onclick="tap(${k})">🔔<small style="color:#fff">${k+1}</small></button>`).join("")+`</div>`;
+ const head=l.mode==="counter"?`<b>${l.foeName}:</b> “${ATK[e.a][0]}”<br><small>Petunjuk: ${ATK[e.a][1]}</small>`:`<b>Selera Raksasa:</b> <small>${WANT[e.w][0]}</small>`;
+ return `<div class="card">${head}</div><div class="moves">`+l.moves.map((m,k)=>`<button onclick="${l.mode==="counter"?"counter":"taste"}(${k})" ${hl(k)?'style="outline:4px solid var(--gold)"':""}>${hl(k)?"⭐ ":""}${m[0]}<small>${m[1]}</small></button>`).join("")+`</div>`}
+function pull(){if(S.over)return;const l=L[S.i],e=S.e,dd=Math.abs(e.p-e.z);let d,t,f;
+ if(dd<=5){d=r(18,22);t="Tarikan sempurna!";f="SRET!"}else if(dd<=12){d=r(10,14);t="Lumayan, gong bergeser.";f="TARIK!"}else{d=0;t="Meleset! Tali licin kena lumpur.";f="PLEP!"}
+ S.hp-=d;S.t++;S.log.push(`${t}${d?` Hambatan -${d}`:""}`);
+ if(check()){stopT();draw();fx(f);return}
+ const p=r(8,12);S.me-=p;S.hp=Math.min(l.hp,S.hp+6);S.log.push(`Arus menyeret gong: Stamina -${p}, hambatan +6`);shk();
+ check();e.z=r(25,75);S.tip=d>=18?"Mantep, timing pas! Ulangi.":d?"Coba incar tengah zona hijau biar tarikan sempurna.":"Tunggu penanda masuk zona hijau, baru klik. Jangan buru-buru.";
+ if(S.me<=30&&!S.over)S.tip="Stamina tipis! Fokus incar tengah zona hijau.";
+ if(S.over)stopT();draw();fx(f)}
+function counter(k){if(S.over)return;const l=L[S.i],e=S.e,a=ATK[e.a];let d,f;S.t++;S.hint=0;
+ if(k===a[2]){d=r(22,28);S.hp-=d;S.log.push(`<b>${l.moves[k][0]}</b> nyambung! ${l.foeName} -${d}, kamu nggak kena.`);f="SAH!";S.tip="Mantep, jurusnya pas. Baca petunjuk lagi tiap giliran."}
+ else{d=r(5,9);S.hp-=d;const p=r(12,18);S.me-=p;S.log.push(`${l.moves[k][0]} kurang nyambung. Musuh -${d}, kamu kena Mental -${p}.`);f="DUAR!";S.tip=`Tadi klaimnya "${a[1]}". Jurus yang nyambung: ${l.moves[a[2]][0]}.`;shk()}
+ check();if(S.over)stopT();else{e.a=pickDiff(4,e.a);if(S.me<=35)S.tip="Mental tipis! Baca petunjuk dengan teliti supaya nggak kena serangan."}draw();fx(f)}
+function tap(k){const e=S.e,l=L[S.i];if(S.over||e.ph!=="play")return;
+ if(e.seq[e.i]===k){e.i++;if(e.i<e.seq.length){draw();lit(k);return}
+  const d=r(22,28);S.hp-=d;S.me=Math.min(100,S.me+8);S.t++;S.log.push(`Ritme sempurna! ${l.foeName}: emosi -${d}, Mental +8`);S.tip="Ritme pas! Tarik napas, ronde berikutnya makin panjang."}
+ else{const d=e.i*3,p=r(14,20);S.hp-=d;S.me-=p;S.t++;S.log.push(`Ritme salah! Raksasa menghentak: Mental -${p}. Emosi -${d}`);S.tip="Salah ritme. Hafalkan urutan nyalanya, jangan terburu-buru.";shk()}
+ if(check()){stopT();draw();return}
+ S.tip+=` Sisa ${l.turns-S.t} ronde, emosi ${Math.round(S.hp)} (target ${l.goal}).`;newSeq();draw()}
+function taste(k){if(S.over)return;const l=L[S.i],e=S.e,w=WANT[e.w];let d,f;S.t++;S.hint=0;
+ if(k===w[1]){d=r(22,28);if(S.last>=0&&k!==S.last){d+=4;S.log.push("Variasi bagus! Bonus +4")}f=l.moves[k][4];S.tip="Pas! Raksasa gampang bosan, jangan ulang jurus yang sama terus."}
+ else{d=r(6,10);const p=r(10,16);S.me-=p;S.log.push(`${l.moves[k][0]} kurang cocok. Serangan gabungan: Mental -${p}`);f="HMM?";shk();S.tip=`Tadi Raksasa mau jurus ${l.moves[w[1]][0]}. Baca selera dia tiap giliran.`}
+ if(k===S.last){d=Math.max(0,d-5);S.log.push("Raksasa bosan dengar jurus yang sama! Efek -5")}
+ S.hp-=d;S.log.push(`<b>${l.moves[k][0]}</b>: ketertarikan +${d}`);S.last=k;
+ check();if(S.over)stopT();else e.w=pickDiff(4,e.w);draw();fx(f)}
+const DR=(x,y)=>`<path d="M${x} ${y}q-4 7 0 9q4-2 0-9z" fill="#7fc4ec" stroke-width="1.5"/>`;
+function mmood(){return S.me>60?0:S.me>30?1:2}
+function fmood(){const l=L[S.i],p=l.goal?(S.hp-l.goal)/(l.hp-l.goal):S.hp/l.hp;return p>.6?0:p>.3?1:2}
+function jface(mm){const E=(r)=>`<circle cx="-6" cy="104" r="${r}" fill="#2a1d12" stroke="none"/><circle cx="6" cy="104" r="${r}" fill="#2a1d12" stroke="none"/>`;
+ if(mm==0)return E(2)+`<path d="M-5 111q5 4 10 0" fill="none"/>`;
+ if(mm==1)return E(2.5)+`<path d="M-10 98l7 3M10 98l-7 3M-5 113q2.5-3 5 0t5 0" fill="none" stroke-width="2"/>`+DR(18,96);
+ return `<path d="M-10 101l6 6M-4 101l-6 6M4 101l6 6M10 101l-6 6M-6 116q6-7 12 0" fill="none" stroke-width="2"/>`+DR(20,94)+DR(-20,98)+`<polygon points="0,50 3,58 11,58 5,63 7,71 0,66 -7,71 -5,63 -11,58 -3,58" fill="#ffe14a" stroke-width="1.5"/>`}
+function wface(fm){const eye=(r,p)=>`<circle cx="296" cy="148" r="${r}" fill="#fff" ${K}/><circle cx="332" cy="148" r="${r}" fill="#fff" ${K}/><circle cx="298" cy="150" r="${p}" fill="#2a1d12"/><circle cx="330" cy="150" r="${p}" fill="#2a1d12"/>`;
+ if(fm==0)return eye(10,4)+`<path d="M284 130L306 138M344 130L322 138" stroke="#2a1d12" stroke-width="4" stroke-linecap="round"/><path d="M300 178q18-14 36 0z" fill="#12304a" ${K}/>`;
+ if(fm==1)return eye(8,3)+`<path d="M286 134L306 136M342 134L322 136M302 178q16-4 32 0" fill="none" ${K}/>`+DR(352,120);
+ return `<path d="M286 150q10 8 20 0M322 150q10 8 20 0M284 138L306 132M344 138L322 132M304 180q6-5 12 0t12 0" fill="none" ${K}/>`+DR(352,120)+DR(270,130)}
+function aface(fm){const E=ry=>`<ellipse cx="-11" cy="-110" rx="8" ry="${ry}" fill="#12222a" transform="rotate(20 -11 -110)"/><ellipse cx="11" cy="-110" rx="8" ry="${ry}" fill="#12222a" transform="rotate(-20 11 -110)"/>`;
+ if(fm==0)return E(12)+`<path d="M-8 -88q8 5 16-2" fill="none"/>`;
+ if(fm==1)return E(9)+`<path d="M-20 -124l12 4M20 -124l-12 4M-8 -88q4-4 8 0t8 0" fill="none"/>`+DR(26,-132);
+ return `<path d="M-17 -116l12 12M-5 -116l-12 12M5 -116l12 12M17 -116l-12 12" fill="none" stroke-width="3"/><ellipse cy="-86" rx="5" ry="4" fill="#12222a"/>`+DR(26,-132)+DR(-30,-124)}
+function gface(m,f){const E=(r,p)=>`<circle cx="-15" cy="-6" r="${r}" fill="#fff"/><circle cx="15" cy="-6" r="${r}" fill="#fff"/><circle cx="-13" cy="-4" r="${p}" fill="#2a1d12"/><circle cx="13" cy="-4" r="${p}" fill="#2a1d12"/>`,B=`<circle cx="-26" cy="12" r="6" fill="#ff9aa8" stroke="none"/><circle cx="26" cy="12" r="6" fill="#ff9aa8" stroke="none"/>`;
+ if(!m){
+  if(f==0)return E(9,4)+`<path d="M-28 -20L-6 -12M28 -20L6 -12" stroke-width="5" fill="none"/><path d="M-18 28q18-16 36 0z" fill="#7a2a2a"/><path d="M-10 23v5M0 21v6M10 23v5" stroke="#fff" fill="none"/>`;
+  if(f==1)return E(9,3)+`<path d="M-28 -18L-6 -14M28 -18L6 -14" stroke-width="4" fill="none"/><path d="M-14 28q14-10 28 0z" fill="#7a2a2a"/>`+DR(34,-30);
+  return E(11,2.5)+`<path d="M-26 -26q10-8 20-2M26 -26q-10-8-20-2" fill="none"/><ellipse cy="26" rx="6" ry="7" fill="#7a2a2a"/>`}
+ if(f==0)return E(9,4)+`<path d="M-26 -22q10-8 20-2M26 -22q-10-8-20-2M-12 20q12 8 24 0" fill="none"/>`;
+ if(f==1)return E(10,4)+`<path d="M-26 -24q10-8 20-2M26 -24q-10-8-20-2" fill="none"/>`+B+`<path d="M-14 16q14 14 28 0z" fill="#7a2a2a"/>`;
+ return `<circle cx="-15" cy="-6" r="11" fill="#fff"/><circle cx="15" cy="-6" r="11" fill="#fff"/><path d="M-15 -14l3 8-3 8-3-8zM15 -14l3 8-3 8-3-8z" fill="#e0a312" stroke="none"/>`+B+`<path d="M-18 14q18 20 36 0z" fill="#7a2a2a"/>`}
+const bu=(x,y,c)=>`<g stroke="${c}" stroke-width="2.5" stroke-linecap="round">${[0,1,2,3,4,5,6,7].map(k=>{const a=k*Math.PI/4;return `<line x1="${x+Math.cos(a)*7}" y1="${y+Math.sin(a)*7}" x2="${x+Math.cos(a)*17}" y2="${y+Math.sin(a)*17}"/>`}).join("")}</g>`;
+function bg(i){const st=n=>Array.from({length:n},(_,k)=>`<circle cx="${(k*97+13)%400}" cy="${(k*53+7)%105}" r="${k%4?1:2}" fill="#fff" opacity="${.5+(k%3)*.15}"/>`).join("");
+ if(i==0)return `<defs><radialGradient id="rg0"><stop offset="0" stop-color="#fff6c8"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient></defs><circle cx="300" cy="46" r="72" fill="url(#rg0)"/><circle cx="300" cy="46" r="20" fill="#fff3b0"/><path d="M0 120L60 70L110 105L170 55L240 110L300 80L400 125V160H0z" fill="#9fc4b0" opacity=".8"/><path d="M0 135L80 95L150 125L230 85L320 128L400 100V170H0z" fill="#6fa08a"/><path d="M180 40q6-6 12 0M205 28q6-6 12 0M230 44q6-6 12 0" fill="none" stroke="#2a1d12" stroke-width="2" stroke-linecap="round"/>`;
+ if(i==1)return `<defs><radialGradient id="rg1"><stop offset="0" stop-color="#ff9d6e" stop-opacity=".6"/><stop offset="1" stop-color="#ff9d6e" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="190" r="150" fill="url(#rg1)"/>${st(30)}${bu(110,70,"#ffd23f")}${bu(255,52,"#ff7a9c")}<g fill="#150f2e"><path d="M60 190V150L90 126L120 150V190z"/><path d="M270 190V142l36-26 36 26v48z"/><path d="M72 150h36v-8H72z"/></g>`;
+ if(i==2)return `<path d="M0 150Q80 120 160 148T320 138T400 150V190H0z" fill="#161b2c"/>${Array.from({length:28},(_,k)=>`<line x1="${(k*37)%420}" y1="${(k*29)%180}" x2="${(k*37)%420-8}" y2="${(k*29)%180+16}" stroke="#bcd0ff" stroke-width="1.5" opacity=".5"/>`).join("")}<rect width="400" height="210" fill="#fff" opacity=".05"/>`;
+ return `${st(14)}<polygon points="0,0 40,0 150,200 60,200" fill="#7ad7ff" opacity=".12"/><polygon points="400,0 360,0 250,200 340,200" fill="#ff7a9c" opacity=".12"/>${Array.from({length:12},(_,k)=>`<circle cx="${(k*71)%400}" cy="${30+(k*43)%120}" r="${6+k%4*4}" fill="${["#ffd23f","#ff7a9c","#7ad7ff"][k%3]}" opacity=".16"/>`).join("")}`}
+function endArt(){const cf=Array.from({length:22},(_,k)=>`<rect x="${(k*61+9)%390}" y="${(k*37+5)%120}" width="6" height="3" fill="${["#ffd23f","#fff","#7ad7ff","#ff7a9c"][k%4]}" transform="rotate(${k*40} ${(k*61+9)%390} ${(k*37+5)%120})"/>`).join("");
+ return `<svg viewBox="0 0 400 240" role="img" aria-label="Bengkel Custom dan Laundry Kosmik Tanah Baru" style="display:block;width:100%;height:auto;border:3px solid var(--line);border-radius:12px;margin-bottom:10px"><defs><linearGradient id="ge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2a6b"/><stop offset=".6" stop-color="#e6788a"/><stop offset="1" stop-color="#ffc77a"/></linearGradient></defs><rect width="400" height="240" fill="url(#ge)"/><circle cx="200" cy="205" r="95" fill="#ffe9a8" opacity=".35"/>${cf}<g class="bob"><ellipse cx="90" cy="46" rx="34" ry="9" fill="#9aa7c7" ${K}/><path d="M73 44q17-26 34 0z" fill="#bfe9ff" ${K}/><circle cx="75" cy="49" r="2.5" fill="#ffe14a"/><circle cx="90" cy="51" r="2.5" fill="#ffe14a"/><circle cx="105" cy="49" r="2.5" fill="#ffe14a"/></g><rect y="206" width="400" height="34" fill="#6b4426"/><path d="M0 206H400" ${K}/><rect x="130" y="100" width="160" height="108" fill="#e8c88f" ${K}/><path d="M122 100h176l-12-28H134z" fill="#b5532f" ${K}/>${[0,1,2,3,4,5,6,7].map(k=>`<rect x="${130+k*20}" y="100" width="20" height="16" fill="${k%2?"#fff":"#c2412d"}" ${K}/>`).join("")}<rect x="135" y="76" width="150" height="20" rx="4" fill="#2a1d12"/><text x="210" y="90" text-anchor="middle" font-family="Bangers,Impact,sans-serif" font-size="12" fill="#ffd23f" letter-spacing="1">BENGKEL &amp; LAUNDRY KOSMIK</text><rect x="150" y="140" width="34" height="68" fill="#6b4426" ${K}/><rect x="200" y="130" width="76" height="52" rx="6" fill="#dfe8f0" ${K}/><circle cx="238" cy="156" r="19" fill="#7fc4ec" ${K}/><path d="M224 156q7-8 14 0t14 0" fill="none" stroke="#fff" stroke-width="3"/><circle cx="210" cy="56" r="16" fill="#e0a312" ${K}/><circle cx="210" cy="56" r="6" fill="#e6788a" ${K}/><g transform="translate(-26,14)">${jimin(1,0)}</g>${giant(338,128,.95,1,2)}${alien(255,238,.6,1)}<g fill="#ffd23f" ${K}><circle cx="272" cy="160" r="11"/><circle cx="292" cy="144" r="11"/></g><g fill="none" stroke="#b87f0a" stroke-width="2"><circle cx="272" cy="160" r="6"/><circle cx="292" cy="144" r="6"/></g></svg>`}
+function menu(){stopT();S={i:0};const D=["Timing: tarik gong saat penanda di zona hijau","Counter: baca klaim Alien, pilih jurus yang nyambung","Ritme: ingat dan tabuh urutan gong","Selera: baca selera Raksasa, jangan spam jurus"];
+ $("#app").innerHTML=`<h1>Gong Si Bolong</h1><p class="sub">Adu Bacot Kosmik. Pilih level favoritmu!</p><div class="card"><button class="main" onclick="start()">▶ Mulai cerita dari awal</button><button style="width:100%;margin-top:8px;text-align:center" onclick="fin()">🎬 Lihat ending</button></div>`+L.map((l,i)=>`<div class="card lvc"><svg viewBox="0 0 400 210" role="img" aria-label="${l.n}">${scene(i)}${jimin(i,0)}${foe(i,0)}</svg><span class="lv">${l.n}</span><br><small>Fase ${l.act}. ${D[i]}</small><button class="main" onclick="pick(${i})">Main level ini</button></div>`).join("")}
+function pick(i){stopT();S={i:i};level(i,100)}
+function best(){return L[S.i].moves.reduce((a,b)=>a[2]+a[3]<b[2]+b[3]?b:a)}
+function mkTip(m,d){const l=L[S.i];let t="";
+ if(m){const b=best();if(m[2]+m[3]<b[2]+b[3]-4)t=`Jurus ${m[0]} kurang efektif di sini. Coba ${b[0]} biar lebih cepat.`;else if(d>=m[3]-1)t=`Kena telak! ${m[0]} lagi mantep.`;else t=`Lanjut terus. Semua jurus tetap sah, yang penting konsisten.`}else t=`Mental pulih. Balik serang pakai ${best()[0]}.`;
+ if(l.turns){const left=l.turns-S.t,need=S.hp-l.goal;if(need>0&&left>0)t=`Sisa ${left} giliran, bar masih perlu turun ${Math.round(need)}. Rata-rata butuh ${Math.ceil(need/left)} per giliran.`+(need/left>20?" Pakai jurus terkuat, jangan buang giliran.":"")}
+ if(S.me<=35&&!S.over)t=l.heal?`Mental tipis! Pakai Kopi atau Jamu sebelum kena serangan lagi.`:`${l.me} tipis! Serang pakai jurus terkuat (${best()[0]}), nggak ada item di level ini.`;
+ S.tip=t}
+function loseTip(){const l=L[S.i];return S.me<=0?(l.heal?"Mental habis. Pakai Kopi atau Jamu begitu Mental di bawah 40.":`${l.me} habis sebelum musuh jatuh. Pakai ${best()[0]} dari awal.`):`Giliran habis. Pakai ${best()[0]} dari awal dan jangan buang giliran.`}
+function start(){S={i:0};play("s",[0,0],()=>level(0),"CS01 | Sebelum Level 1");}
+function level(i,keepMe){const l=L[i];S.i=i;S.hp=l.hp;S.me=keepMe??100;S.t=0;S.over=false;S.items={kopi:2,jamu:2};S.log=[l.intro];S.tip=HOW[i];S.hint=0;S.e={};S.last=-1;stopT();setup();draw();}
+function draw(){
+ const l=L[S.i];const shown=l.invert?100-S.hp:S.hp;const foeMax=l.hp;
+ const meCol=S.me>50?"var(--green)":S.me>25?"var(--gold)":"var(--red)";
+ let h=`<h1>Gong Si Bolong</h1><p class="sub">Adu Bacot Kosmik. Prototipe turn-based RPG</p><button class="mini" onclick="menu()" style="margin:0 0 10px">☰ Menu level</button>
+ <div class="card"><span class="lv">${l.n}</span><br><small>Fase ${l.act}${l.turns?` · Giliran ${Math.min(S.t+1,l.turns)} dari ${l.turns}`:""}</small></div>
+ <div class="stage" id="stage"><svg viewBox="0 0 400 210" role="img" aria-label="${l.foeName} melawan Pak Jimin">${scene(S.i)}${jimin(S.i,mmood())}<g class="bob">${foe(S.i,fmood())}</g></svg><span class="env">${l.env}</span><span class="fx" id="fx"></span></div>
+ <div class="card"><div class="bar"><b><span>${l.foeName}: ${l.bar}</span><span>${Math.max(0,Math.round(shown))}${l.invert?"%":""}</span></b><div class="track"><div class="fill" style="width:${Math.max(0,Math.min(100,l.invert?shown:S.hp/foeMax*100))}%;background:${l.invert?"var(--gold)":"var(--red)"}"></div></div></div>
+ ${l.goal?`<small>Target: turun ke ${l.goal} atau kurang</small>`:""}
+ <div class="bar"><b><span>${l.me}</span><span>${Math.max(0,Math.round(S.me))}</span></b><div class="track"><div class="fill" style="width:${Math.max(0,S.me)}%;background:${meCol}"></div></div></div></div>
+ <div class="card log" aria-live="polite">${S.log.slice(-3).map(x=>`<p>${x}</p>`).join("")}</div>${S.over?"":`<div class="card tip"><b>💡 Tips:</b> ${S.tip}${l.mode==="counter"||l.mode==="taste"?`<br><button style="margin-top:8px;min-height:40px" onclick="S.hint=!S.hint;draw()">${S.hint?"Sembunyikan":"Tunjukkan"} jurus disarankan</button>`:""}</div>`}`;
+ if(S.over==="win"){h+=`<div class="card end"><div class="big">🏆</div><p>${l.win}</p><p><b>Imbalan:</b> ${l.reward}</p><button class="main" onclick="${S.i<3?"next()":"fin()"}">${S.i<3?"Lanjut ke level berikutnya":"Lihat ending"}</button></div>`}
+ else if(S.over==="lose"){h+=`<div class="card end"><div class="big">😵</div><p>Gagal di level ini.</p><p>💡 ${loseTip()}</p><button class="main" onclick="level(S.i)">Ulangi level</button></div>`}
+ else if(l.mode){h+=panel()}else{h+=`<div class="moves">`+l.moves.map((m,k)=>`<button onclick="act(${k})" ${S.hint&&m===best()?'style="outline:4px solid var(--gold)"':""}>${S.hint&&m===best()?"⭐ ":""}${m[0]}<small>${m[1]}</small></button>`).join("")+`</div>`;
+  if(l.heal)h+=`<div class="moves" style="margin-top:8px"><button class="item" onclick="use('kopi')" ${S.items.kopi?"":"disabled"}>☕ Kopi Hitam x${S.items.kopi}<small>Mental +25</small></button><button class="item" onclick="use('jamu')" ${S.items.jamu?"":"disabled"}>🌿 Jamu x${S.items.jamu}<small>Mental +25</small></button></div>`}
+ $("#app").innerHTML=h;
+}
+function fx(t){const f=$("#fx");if(!f)return;f.textContent=t;f.classList.remove("go");void f.offsetWidth;f.classList.add("go")}
+function check(){const l=L[S.i];
+ if(S.me<=0){S.over="lose";S.log.push("Mental Pak Jimin habis.");return true}
+ if(l.turns){if(S.hp<=l.goal){S.over="win";return true}if(S.t>=l.turns){S.over="lose";S.log.push("5 giliran habis, Raksasa meledak marah.");return true}}
+ else if(S.hp<=0){S.over="win";return true}
+ return false}
+function act(k){if(S.over)return;const l=L[S.i],m=l.moves[k];const d=r(m[2],m[3]);S.hp-=d;S.t++;
+ S.log.push(`Pak Jimin pakai <b>${m[0]}</b>: ${l.invert?"+":"-"}${d}`);
+ if(check()){draw();fx(m[4]);return}
+ const a=l.atk;const e=r(a[1],a[2]);S.me-=e;S.log.push(`${l.foeName}: ${a[0]} Mental -${e}`);
+ if(S.i===0)S.hp=Math.min(l.hp,S.hp+6);
+ if(check()){}
+ mkTip(m,d);S.hint=0;draw();fx(m[4]);const s=$("#stage");s.classList.add("shake")}
+function use(t){if(S.over||!S.items[t])return;S.items[t]--;S.me=Math.min(100,S.me+25);S.log.push(t==="kopi"?"Seruput Kopi Hitam. Mental +25":"Minum Jamu. Mental +25");
+ const l=L[S.i];const a=l.atk,e=r(a[1],a[2]);S.me-=e;S.t++;S.log.push(`${l.foeName} menyerang: Mental -${e}`);check();mkTip(null);S.hint=0;draw()}
+const P=(s,f,m,w,t,h)=>[s,f,m,w,t,h||""];
+const CUT={
+s:[
+P(0,-1,0,"","Kabut tipis menggantung di atas Sungai Krukut. Burung berkicau pelan. Pak Jimin, bercaping dan berbaju batik lusuh, menyusuri tepian sambil menenteng ember kosong. Langkahnya berhenti: ada kilau aneh di lumpur dekat air.","SCENE 01. EXT. TEPIAN SUNGAI KRUKUT - PAGI"),
+P(0,-1,0,"PAK JIMIN","Ikan nggak dapet, sandal putus, sekarang ada yang kinclong-kinclong di lumpur. Hari yang aneh."),
+P(0,-1,0,"","Ia jongkok dan menggosok lumpur dengan jari. Tampak piringan logam bulat dengan lubang di tengahnya."),
+P(0,-1,0,"","Close-up piringan. Pak Jimin mengetuknya dengan gagang ember. DONG! Bunyi dalam menggema di sepanjang sungai, burung-burung beterbangan.","SCENE 02. EXT. TEPIAN SUNGAI KRUKUT - PAGI"),
+P(0,-1,0,"PAK JIMIN","Gong? Tapi kok bolong tengahnya? Ya sudah, Gong Si Bolong. Cocok."),
+P(0,0,0,"","Arus sungai mendadak menderas. Lumpur menarik gong perlahan ke tengah. Pak Jimin menggulung lengan baju dan memegang tepi gong sekuat tenaga.")],
+0:[
+P(0,-1,0,"","Gong akhirnya terangkat ke daratan. Pak Jimin terduduk ngos-ngosan. Warga berdatangan membawa kain putih dan kembang.","SCENE 01. EXT. TEPIAN SUNGAI KRUKUT - PAGI"),
+P(0,-1,0,"WARGA","Pak Jimin! Itu bunyi yang dulu cuma ada di cerita leluhur!"),
+P(0,-1,0,"","Warga menyelubungi gong dengan kain dan menaburinya kembang. Seorang sesepuh mengangguk khidmat. Pak Jimin hanya bisa melongo sambil memeluk ember."),
+P(1,-1,0,"","Gong diarak ke panggung utama diiringi obor dan musik tanjidor. Langit mendadak mendung dan angin dingin meniup obor satu per satu.","SCENE 02. EXT. PANGGUNG FESTIVAL BUDAYA TANAH BARU - MALAM"),
+P(1,-1,0,"WARGA","Kok tiba-tiba mendung begini?"),
+P(1,1,0,"","Cahaya putih turun dari awan. Sosok berjas rapi membawa koper dan toa mendarat di panggung: Alien Pengacara."),
+P(1,1,0,"ALIEN PENGACARA","Selamat malam, warga. Saya mewakili pemilik sah barang bukti yang kalian arak ini. Ini somasi pertama.")],
+1:[
+P(1,1,1,"","Alien Pengacara terhuyung, toanya berdengung. Warga bersorak lega. Alien mundur ke tepi panggung sambil mengaduk isi koper.","SCENE 01. EXT. PANGGUNG FESTIVAL - MALAM"),
+P(1,1,1,"ALIEN PENGACARA","Ini belum selesai. Saya akan panggil klien saya."),
+P(1,-1,0,"","Tanah bergetar. Gelas di meja bergoyang. Sebuah bayangan raksasa menutupi obor satu per satu."),
+P(2,2,0,"","Raksasa Hijau menjulang di atas panggung, memungut gong dengan dua jari dan memeriksa lubang di tengahnya. Angin kencang merobohkan dekorasi, petir menyambar.","SCENE 02. EXT. PANGGUNG FESTIVAL - MALAM (ANGIN KENCANG)"),
+P(2,2,0,"RAKSASA HIJAU","Ini anting kesayangan saya! Siapa yang membolongi tengahnya?!"),
+P(2,2,0,"","Warga menjerit dan bersembunyi di balik panggung. Pak Jimin melangkah maju sambil mencengkeram capingnya."),
+P(2,2,0,"PAK JIMIN","Pak Raksasa, tenang dulu. Kita bicarakan baik-baik.")],
+2:[
+P(2,2,2,"","Raksasa mengangkat tangan hendak menghantam panggung, lalu berhenti di udara. Dentang gong terakhir Pak Jimin masih bergema. Angin mereda, petir menjauh.","SCENE 01. EXT. PANGGUNG FESTIVAL PORAK-PORANDA - MALAM"),
+P(2,2,2,"RAKSASA HIJAU","Bunyinya enak juga. Tapi kenapa tengahnya bolong? Jelaskan."),
+P(2,2,2,"","Pak Jimin menelan ludah. Alien Pengacara melangkah maju dari balik reruntuhan dengan toa terangkat."),
+P(3,3,0,"","Panggung sunyi tegang. Alien membuka koper dan menarik map tebal berisi pasal-pasal. Semua mata tertuju pada Pak Jimin.","SCENE 02. EXT. PANGGUNG FESTIVAL - MALAM (SUNYI)"),
+P(3,3,0,"ALIEN PENGACARA","Klien saya menuntut ganti rugi! Pasal pengerusakan barang bukti!"),
+P(3,3,0,"","Pak Jimin menatap gong, lalu lubang di tengahnya, dan tersenyum tipis. Sebuah ide muncul."),
+P(3,3,0,"PAK JIMIN","Itu bukan rusak, Pak. Itu desain.")],
+3:[
+P(3,3,2,"","Raksasa mengangkat gong ke telinganya, mencocokkan lubang dengan antingnya, lalu tersenyum lebar. Matanya berbinar.","SCENE 01. EXT. PANGGUNG FESTIVAL - MALAM"),
+P(3,3,2,"RAKSASA HIJAU","Custom Hollow Vintage! Keren banget. Somasi dibatalkan!"),
+P(3,3,2,"","Alien Pengacara terdiam, map di tangannya jatuh. Dengan wajah pasrah ia merogoh saku dan melempar dua koin emas raksasa ke Pak Jimin."),
+P("end",-1,0,"","Matahari terbit. Sebuah toko baru berdiri dengan papan BENGKEL CUSTOM &amp; LAUNDRY KOSMIK dan gong bolong terpasang di atapnya. Warga mengantre membawa cucian. Sebuah UFO kecil parkir di samping toko, Raksasa duduk di depan dengan anting barunya.","SCENE 02. EXT. TANAH BARU - PAGI"),
+P("end",-1,0,"WARGA","Pak Jimin, cucian saya sekalian di-custom bolong ya!"),
+P("end",-1,0,"PAK JIMIN","Boleh. Tapi bolongnya bayar sendiri."),
+P("end",-1,0,"","Pak Jimin tertawa dan mengetuk gong sekali. DONG! Layar perlahan menggelap.")]
+};
+function play(k,_,then,title){S.cut={k,p:0,then,title};drawCut()}
+function drawCut(){const c=S.cut,ls=CUT[c.k],pg=ls[c.p],last=c.p>=ls.length-1;let hd="";for(let j=0;j<=c.p;j++)if(ls[j][5])hd=ls[j][5];
+ const nw=c.p>0&&ls[c.p-1][0]!==pg[0],isEnd=pg[0]==="end";
+ const art=isEnd?`<div class="${nw?"wipe":""}" style="margin-bottom:12px">${endArt()}</div>`:`<div class="stage${nw?" wipe":""}"><svg viewBox="0 0 400 210" role="img" aria-label="Adegan cerita">${scene(pg[0])}${jimin(pg[0],0)}${pg[1]>=0?`<g class="bob">${foe(pg[1],pg[2])}</g>`:""}</svg></div>`;
+ $("#app").innerHTML=`<h1>Gong Si Bolong</h1><div class="card"><span class="lv">${c.title}</span><br><small>${hd}</small></div>${art}<div class="card dlg">${pg[3]?`<b class="who">${pg[3]}</b>`:""}<p class="fade${pg[3]?"":" act"}">${pg[4]}</p><div class="row"><button class="main" onclick="cutNext()">${last?"Lanjut":"Berikutnya"}</button><button onclick="cutSkip()">Lewati</button><small>${c.p+1}/${ls.length}</small></div></div>`}
+function cutNext(){const c=S.cut;if(c.p<CUT[c.k].length-1){c.p++;drawCut()}else cutSkip()}
+function cutSkip(){const f=S.cut.then;S.cut=null;f()}
+function next(){const i=S.i,l=L[i];let m=S.me;if(l.restore)m=Math.min(100,m+50);m=Math.max(m,40);play(i,[i,i+1],()=>level(i+1,m),"CS0"+(i+2)+" | Setelah Level "+(i+1))}
+function fin(){play(3,[3,3],end,"CS05 | Setelah Level 4")}
+function end(){$("#app").innerHTML=`<h1>Gong Si Bolong</h1><div class="card end">${endArt()}<div class="big" style="display:none">🔧🧺✨</div><p class="lv" style="font-size:26px">Bengkel Custom dan Laundry Kosmik Tanah Baru</p><p>Satu ending tunggal. Semua jalur argumen bermuara ke sini.</p><button class="main" onclick="start()">Main dari awal</button><button style="width:100%;margin-top:8px;text-align:center" onclick="menu()">Menu level</button></div>`}
+menu();
+</script>
+</body>
+</html>
